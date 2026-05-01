@@ -8,4 +8,4 @@ It also allows users to clear all input or delete numbers one by one. A lightwei
 日常的に使いやすく、実用的であることを目的としています。加算、減算、乗算、除算といった基本的な計算機能に対応しています。
 また、すべての入力をクリアしたり、数字を1つずつ削除することも可能です。シンプルで使いやすい日常向けのツールです。
 
-<img width="802" height="998" alt="Image" src="https://github.com/user-attachments/assets/eb78bf57-96ea-4097-830b-a7b4c665dd40" />
+<img width="796" height="992" alt="Image" src="https://github.com/user-attachments/assets/81e5b057-233c-47af-9a46-3fbf201a8e81" />
